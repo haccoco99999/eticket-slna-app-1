@@ -52,7 +52,7 @@ export default function Header() {
                 </span>
               </a>
               {item.children && item.children.length > 0 ? (
-                <div className="invisible absolute left-0 top-full z-20 min-w-[180px] translate-y-2 rounded-md border border-zinc-200 bg-white p-2 text-left text-[13px] font-semibold normal-case text-zinc-800 shadow-md opacity-0 transition-all duration-150 group-hover:visible group-hover:translate-y-1 group-hover:opacity-100">
+                <div className="invisible absolute left-0 top-full z-20 min-w-[180px] translate-y-4 rounded-md border border-zinc-200 bg-white p-2 text-left text-[13px] font-semibold normal-case text-zinc-800 shadow-md opacity-0 transition-all duration-150 group-hover:visible group-hover:translate-y-3 group-hover:opacity-100">
                   {item.children.map((child) => (
                     <a
                       key={child.label}
